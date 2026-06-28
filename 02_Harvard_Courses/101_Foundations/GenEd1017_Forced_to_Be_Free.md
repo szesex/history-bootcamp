@@ -4,12 +4,23 @@ tags:
  - 袁騰飛筆記 / Yuan-Style Notes
  - US_Military_Weapons
  - 中英對照 / Bilingual
-status: 已完成 / Completed
+ - course
+ - harvard-101
+ - us-military-weapons
+status: done
 priority: ★★★★★
+phase: 1
 course_code: GenEd 1017
 course_title: Forced to Be Free - Americans as Occupiers and Nation-Builders
 date_studied: 2026-06-21
+date_deployed: 2026-06-28
 version: 中性修訂版 v2 (Neutral revision v2)
+estimated_hours: 8
+actual_hours: 6.5
+deployment: "[[04_US_Military_Weapons_Asia/01_Timelines/1898-1945_Overseas_Colonial]]"
+dataview_index: "[[00_大綱/06_課程任務追蹤]]"
+week_standup: "[[00_大綱/Week_Standups/Week1_Standup_2026-06-28]]"
+note_origin: pre-bootcamp self-study (bootcamp start_date 為 2026-06-22，date_studied 早一日，視為 warm-up 預習)
 ---
 
 # GenEd 1017 — Forced to Be Free: Americans as Occupiers and Nation-Builders
