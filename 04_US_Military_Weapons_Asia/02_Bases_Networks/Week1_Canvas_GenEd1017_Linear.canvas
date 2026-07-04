@@ -1,0 +1,237 @@
+{
+  "nodes": [
+    {
+      "id": "e1_1898",
+      "type": "text",
+      "text": "**1898** — 美西戰爭 — Philippines / Guam / Puerto Rico 取得\n\n起點。戰後美軍喺 Visayas / Luzon 部署 regular army units（1899-1902 鎮壓）\n\n*Source*: [[1898-1945_Overseas_Colonial]] Anchor 1",
+      "x": -180,
+      "y": 0,
+      "width": 360,
+      "height": 110,
+      "color": "1"
+    },
+    {
+      "id": "ph_e2_of_14",
+      "type": "text",
+      "text": "**[Event 2 of 14 — TBD]** — _年 — 待補事件_\n\n年份：_\n地點：_\n事件：_\n\n*Source*: *Reference needed*: syllabus / primary source / 跨 course notes (e.g. Course 5 Hist 47)\n\n*Status*: [empty scaffold]",
+      "x": -180,
+      "y": 160,
+      "width": 360,
+      "height": 110,
+      "color": "6"
+    },
+    {
+      "id": "e3_1902",
+      "type": "text",
+      "text": "**1902** — Philippine-American War 結束 — garrison 制度化\n\n由 expeditionary operations 過渡到 permanent garrison model\n\n*Source*: [[1898-1945_Overseas_Colonial]] Anchor 2",
+      "x": -180,
+      "y": 320,
+      "width": 360,
+      "height": 110,
+      "color": "1"
+    },
+    {
+      "id": "ph_e4_of_14",
+      "type": "text",
+      "text": "**[Event 4 of 14 — TBD]** — _年 — 待補事件_\n\n年份：_\n地點：_\n事件：_\n\n*Source*: *Reference needed*: syllabus / primary source / 跨 course notes (e.g. Course 5 Hist 47)\n\n*Status*: [empty scaffold]",
+      "x": -180,
+      "y": 480,
+      "width": 360,
+      "height": 110,
+      "color": "6"
+    },
+    {
+      "id": "ph_e5_of_14",
+      "type": "text",
+      "text": "**[Event 5 of 14 — TBD]** — _年 — 待補事件_\n\n年份：_\n地點：_\n事件：_\n\n*Source*: *Reference needed*: syllabus / primary source / 跨 course notes (e.g. Course 5 Hist 47)\n\n*Status*: [empty scaffold]",
+      "x": -180,
+      "y": 640,
+      "width": 360,
+      "height": 110,
+      "color": "6"
+    },
+    {
+      "id": "ph_e6_of_14",
+      "type": "text",
+      "text": "**[Event 6 of 14 — TBD]** — _年 — 待補事件_\n\n年份：_\n地點：_\n事件：_\n\n*Source*: *Reference needed*: syllabus / primary source / 跨 course notes (e.g. Course 5 Hist 47)\n\n*Status*: [empty scaffold]",
+      "x": -180,
+      "y": 800,
+      "width": 360,
+      "height": 110,
+      "color": "6"
+    },
+    {
+      "id": "ph_e7_of_14",
+      "type": "text",
+      "text": "**[Event 7 of 14 — TBD]** — _年 — 待補事件_\n\n年份：_\n地點：_\n事件：_\n\n*Source*: *Reference needed*: syllabus / primary source / 跨 course notes (e.g. Course 5 Hist 47)\n\n*Status*: [empty scaffold]",
+      "x": -180,
+      "y": 960,
+      "width": 360,
+      "height": 110,
+      "color": "6"
+    },
+    {
+      "id": "e8_1945",
+      "type": "text",
+      "text": "**1945** — WWII 結束 — Japan / Okinawa 佔領 + 大規模基地系統\n\n由「臨時軍事佔領」過渡到「長期前進部署」轉折點\n\n*Source*: [[1898-1945_Overseas_Colonial]] Anchor 3",
+      "x": -180,
+      "y": 1120,
+      "width": 360,
+      "height": 110,
+      "color": "1"
+    },
+    {
+      "id": "ph_e9_of_14",
+      "type": "text",
+      "text": "**[Event 9 of 14 — TBD]** — _年 — 待補事件_\n\n年份：_\n地點：_\n事件：_\n\n*Source*: *Reference needed*: syllabus / primary source / 跨 course notes (e.g. Course 5 Hist 47)\n\n*Status*: [empty scaffold]",
+      "x": -180,
+      "y": 1280,
+      "width": 360,
+      "height": 110,
+      "color": "6"
+    },
+    {
+      "id": "ph_e10_of_14",
+      "type": "text",
+      "text": "**[Event 10 of 14 — TBD]** — _年 — 待補事件_\n\n年份：_\n地點：_\n事件：_\n\n*Source*: *Reference needed*: syllabus / primary source / 跨 course notes (e.g. Course 5 Hist 47)\n\n*Status*: [empty scaffold]",
+      "x": -180,
+      "y": 1440,
+      "width": 360,
+      "height": 110,
+      "color": "6"
+    },
+    {
+      "id": "e11_1951_52",
+      "type": "text",
+      "text": "**1951/52** — San Francisco Peace Treaty + 美日安保條約\n\n由「佔領」過渡到「同盟 + 基地租借」\n\n*Source*: [[1898-1945_Overseas_Colonial]] Anchor 4",
+      "x": -180,
+      "y": 1600,
+      "width": 360,
+      "height": 110,
+      "color": "1"
+    },
+    {
+      "id": "ph_e12_of_14",
+      "type": "text",
+      "text": "**[Event 12 of 14 — TBD]** — _年 — 待補事件_\n\n年份：_\n地點：_\n事件：_\n\n*Source*: *Reference needed*: syllabus / primary source / 跨 course notes (e.g. Course 5 Hist 47)\n\n*Status*: [empty scaffold]",
+      "x": -180,
+      "y": 1760,
+      "width": 360,
+      "height": 110,
+      "color": "6"
+    },
+    {
+      "id": "ph_e13_of_14",
+      "type": "text",
+      "text": "**[Event 13 of 14 — TBD]** — _年 — 待補事件_\n\n年份：_\n地點：_\n事件：_\n\n*Source*: *Reference needed*: syllabus / primary source / 跨 course notes (e.g. Course 5 Hist 47)\n\n*Status*: [empty scaffold]",
+      "x": -180,
+      "y": 1920,
+      "width": 360,
+      "height": 110,
+      "color": "6"
+    },
+    {
+      "id": "ph_e14_of_14",
+      "type": "text",
+      "text": "**[Event 14 of 14 — TBD]** — _年 — 待補事件_\n\n年份：_\n地點：_\n事件：_\n\n*Source*: *Reference needed*: syllabus / primary source / 跨 course notes (e.g. Course 5 Hist 47)\n\n*Status*: [empty scaffold]",
+      "x": -180,
+      "y": 2080,
+      "width": 360,
+      "height": 110,
+      "color": "6"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_0_1",
+      "fromNode": "e1_1898",
+      "toNode": "ph_e2_of_14",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "edge_1_2",
+      "fromNode": "ph_e2_of_14",
+      "toNode": "e3_1902",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "edge_2_3",
+      "fromNode": "e3_1902",
+      "toNode": "ph_e4_of_14",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "edge_3_4",
+      "fromNode": "ph_e4_of_14",
+      "toNode": "ph_e5_of_14",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "edge_4_5",
+      "fromNode": "ph_e5_of_14",
+      "toNode": "ph_e6_of_14",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "edge_5_6",
+      "fromNode": "ph_e6_of_14",
+      "toNode": "ph_e7_of_14",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "edge_6_7",
+      "fromNode": "ph_e7_of_14",
+      "toNode": "e8_1945",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "edge_7_8",
+      "fromNode": "e8_1945",
+      "toNode": "ph_e9_of_14",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "edge_8_9",
+      "fromNode": "ph_e9_of_14",
+      "toNode": "ph_e10_of_14",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "edge_9_10",
+      "fromNode": "ph_e10_of_14",
+      "toNode": "e11_1951_52",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "edge_10_11",
+      "fromNode": "e11_1951_52",
+      "toNode": "ph_e12_of_14",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "edge_11_12",
+      "fromNode": "ph_e12_of_14",
+      "toNode": "ph_e13_of_14",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "edge_12_13",
+      "fromNode": "ph_e13_of_14",
+      "toNode": "ph_e14_of_14",
+      "fromSide": "bottom",
+      "toSide": "top"
+    }
+  ]
+}
