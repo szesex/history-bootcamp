@@ -158,3 +158,13 @@ The History Department's own research-training track.
 ---
 
 *Compiled for the DHGA Capstone (Saba, June 2026). Re-verify each entry against the live HKU pages before using in a graded context.*
+
+---
+
+## See also
+
+- **DHGA Capstone canonical** (with `[T1]/[T2]/[T3]` formatting and capstone-section mapping):
+  [szesex/dhga-weaponhistory `courses/HKU_History/HKU_History_Courses.md`](https://github.com/szesex/dhga-weaponhistory/blob/master/courses/HKU_History/HKU_History_Courses.md)
+  — Original compiled-for-capstone version committed 2026-06-08 (`6c487c6`) with course-section mapping (e.g., "HIST2118 → C0 convergence argument").
+- This file (bootcamp copy) preserves the same tiering with `note_status: reference-catalog` frontmatter and adds **HIST1025 bootcamp-planning collision** annotations (HIST1025 = Harvard, not HKU — resolved 2026-07-04).
+- The capstone version is the authoritative source for capstone-tier reasoning; this bootcamp version is for Phase 1 bootcamp logistics (course selection, sequence planning, instructor verification).
