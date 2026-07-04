@@ -158,7 +158,7 @@ HKU+Harvard_History_全course_自學/
 - [x] 完成 GenEd 1017 中英對照筆記（中性 v2，已 commit）
 - [x] 建立 vault 結構 + 7 個 foundation file
 - [x] Set up OpenClaw cron jobs（Sat/Sun 09:00 HKT）
-- [x] Configure git remote `git@github.com:szesex/hkuh-history-bootcamp.git`
+- [x] Configure git remote `git@github.com:szesex/history-bootcamp.git` (2026-07-04 修正：本來寫錯 `hkuh-history-bootcamp`，已改)
 - [ ] **Create GitHub repo** on github.com（user action）
 - [ ] 開始寫下一門核心課程筆記（建議 HIST1025）
 - [ ] 畫至少 1 張 Canvas 網絡圖
