@@ -137,18 +137,23 @@ The History Department's own research-training track.
 
 ---
 
-## ⚠️ Bootcamp planning collision (surfaced 2026-07-04 by agent)
+## ⚠️ Bootcamp planning collision (surfaced 2026-07-04 by agent) — **RESOLVED 2026-07-04 07:54 UTC**
 
 **Phase 1 bootcamp sequence (per `MEMORY.md` Week 1 standup tracker):**
 `GenEd 1017 ✓ → HIST1025 → GenEd 1068 → HIST1023 → Hist 47 → Hist 38 → HIST2118 → Hist 14`
 
-**HIST1025** is the next planned course (was scheduled for 2026-07-03 / 7/4-5 per Week 1 standup tracker decision).
+**HIST1025** was the next planned course (scheduled for 2026-07-03 / 7/4-5 per Week 1 standup tracker decision).
 
 **Issue:** This catalog's Notes & caveats explicitly flag **HIST1025 as not on the 2025-26 HKU page**.
 
-**Open question (needs Saba clarification, NOT in option-1 auto-scope):**
-- Is HIST1025 a Harvard course (not HKU)? If yes, this HKU catalog is irrelevant to HIST1025 and bootcamp plan unaffected.
-- Was HIST1025 supposed to be HKU? If yes, bootcamp sequence needs re-route (e.g., HIST1023 Modern East Asia as next step).
+**Resolution (Saba, msg 2300):** HIST1025 is a **Harvard course**, not HKU. Therefore:
+- This HKU catalog is irrelevant to HIST1025 planning
+- Bootcamp sequence **unaffected** (no re-route needed)
+- Future Harvard-side sources must be consulted for HIST1025 syllabus / lecture / primary source
+- MEMORY.md updated 2026-07-04 to annotate HIST1025 = Harvard in sequence entry
+
+**Still open (lower priority, not blocking HIST1025 start):**
+- HIST1025 Harvard source identification (course catalog URL? instructor? 2025-26 timing?)
 
 ---
 
