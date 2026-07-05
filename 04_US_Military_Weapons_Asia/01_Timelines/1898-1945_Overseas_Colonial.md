@@ -91,6 +91,69 @@ last_updated: 2026-06-28
 | Japan (Honshu) | Yokosuka, Yokota | 海上 + 空軍主力 | 1945–present |
 | **Overall trend** | 由戰後臨時軍事控制 → 長期、制度化嘅前進基地架構 | **structural shift** | 1898–1952 |
 
+### Base-Specific Anchors（由 v2 note「Key Bases & Military Presence」table 提煉 / synthesized 2026-07-05）
+
+#### Anchor 5 — Clark Air Base / Subic Bay Naval Base (Philippines hub)
+
+| 字段 | 內容 |
+|------|------|
+| **日期 / Date** | 1903 (Clark 啟用) / 1901 (Subic 開始 naval usage) |
+| **地點 / Location** | Luzon, Philippines |
+| **事件 / Event** | 由 Manila / Cavite 戰時基地過渡到 permanent garrison 架構；Subic Bay 喺 1901 年起 naval usage |
+| **戰略功能 / Strategic function** | 西太平洋 air-sea hub (per v2 note) |
+| **Source** | GenEd 1017 v2 「Key Bases & Military Presence」 table row 1 |
+| **Reflexivity** | 1899–1902 鎮壓期同 garrison 期嘅 institutionalization 分界點；Base 名同現代 Philippine politics (1991 Senate 拒續約) 嘅 long-tail 影響待 Course 5 (Hist 47) 接 |
+
+#### Anchor 6 — Kadena / Futenma (Okinawa)
+
+| 字段 | 內容 |
+|------|------|
+| **日期 / Date** | 1945 (戰後佔領起始) |
+| **地點 / Location** | Okinawa, Japan (US-administered 直至 1972) |
+| **事件 / Event** | 美軍喺沖繩建立大規模且持續嘅軍事基地系統 (per v2 note) |
+| **戰略功能 / Strategic function** | 美國喺亞洲最重要嘅前進部署地之一 (per v2 note) |
+| **Source** | GenEd 1017 v2 「Key Bases & Military Presence」 table row 2 |
+| **Reflexivity** | 沖繩 civilian voice 仍係 framework placeholder；Futenma relocation 議題 (1996 SACO → 至今未解決) 屬 civilian-perspective analysis，Course 5 期間補 primary sources |
+
+#### Anchor 7 — Yokosuka / Yokota (Honshu)
+
+| 字段 | 內容 |
+|------|------|
+| **日期 / Date** | 1945 (戰後佔領起始) |
+| **地點 / Location** | Honshu, Japan |
+| **事件 / Event** | Yokosuka naval base 同 Yokota air base 喺佔領初期建立 |
+| **戰略功能 / Strategic function** | 海上 + 空軍主力 (per v2 note) |
+| **Source** | GenEd 1017 v2 「Key Bases & Military Presence」 table row 3 |
+| **Reflexivity** | Honshu bases 對 civilian population 嘅 impact 比 Okinawa 低（沖繩 civilian 比例特殊）；Honshu bases 較接近 Japan 本土政治主流，兩者對比可作 Course 5 期間 civilian voice 對照 |
+
+### Base Network Topology Sketch（ASCII，synthesized from v2 + Anchors 1-7）
+
+```
+[U.S. strategic center (Washington / Pentagon)]
+              |
+              | expeditionary (1898)
+              v
+   [Anchor 1: 1898 — Philippines acquisition]
+              |
+              | garrison transition (1902)
+              v
+   [Anchor 2: 1902 — institutionalization]
+              |
+              | permanent deployment (1945)
+              v
+   [Anchor 5: Clark / Subic] <────── transit / logistics ──────> [Anchor 6: Kadena / Futenma]
+                                                                  |
+                                                                  | hub to mainland
+                                                                  v
+                                                            [Anchor 7: Yokosuka / Yokota]
+                                                                  |
+                                                                  | legal framework (1951/52)
+                                                                  v
+                                                            [Anchor 4: SF Treaty + US-Japan Security Treaty]
+```
+
+**Note**: 呢個 topology sketch 純粹係 **synthesis 既有 v2 material** 嘅 ASCII render，**唔係** new strategic analysis。對應 Canvas 嘅 Strategy A（minimal honest, 3+3 nodes）擴展到 7 anchors + 4 specific bases。
+
 ---
 
 ## 三、Strategic & Structural Analysis / 戰略與結構分析
@@ -174,4 +237,18 @@ last_updated: 2026-06-28
 
 ---
 
-— End of 1898–1945 Overseas Colonial timeline anchor. v1 deployed 2026-06-28.
+## 七、Version History / 版本歷史
+
+| Version | Date (UTC) | Change | Author |
+|---------|-----------|--------|--------|
+| v1 | 2026-06-28 01:00 | 4 anchors (1898/1902/1945/1951-52) + base network genesis + 3 structural drivers + Canvas 結構 (Section IV) | Sunday 深化日 auto |
+| v2 | 2026-07-05 01:00 | 擴展 3 base-specific anchors (Clark/Subic Anchor 5, Kadena/Futenma Anchor 6, Yokosuka/Yokota Anchor 7) + base network topology ASCII sketch + reflexivity notes per anchor；**synthesized from existing v2 note data，唔含 new strategic analysis** | Sunday 深化日 auto |
+
+**Reflexivity note (v2 extension)**: 
+- v2 嘅 3 個 base-specific anchors 全部由 GenEd 1017 v2 note 嘅「Key Bases & Military Presence」 table 提煉，**冇** new course content。
+- Base network topology sketch 係 ASCII render 而唔係 Canvas 實檔；Canvas 嘅 .canvas file 仍然係 Week 1 linear 14-event scaffold (10/14 events 仍係 placeholder)。
+- v2 嘅 Section III (Strategic & Structural Analysis) 維持 v1 內容——呢段係 strategic analysis text，per Tier C 規則唔做 auto-extension。
+
+---
+
+— End of 1898–1945 Overseas Colonial timeline anchor. v2 deployed 2026-07-05.
