@@ -36,15 +36,38 @@ note_status: pre-content-outline
 | **Source attribution** | GenEd 1017 v2 note (`02_Harvard_Courses/101_Foundations/GenEd1017_Forced_to_Be_Free.md`) |
 | **Reflexivity note** | 純粹 US-centric 視角；Pacific Islander / Korean / Chinese 視角 silence (per Week 1 + Week 2 standup) |
 
-### Anchor slot list (for user-side fill)
+### Anchor readiness (Sunday 2026-07-12 update)
 
-- [ ] 1898 — Spanish-American War / Philippines acquisition
-- [ ] 1902 — Philippine-American War 結束 / garrison institutionalization
-- [ ] 1903 / 1901 — Clark Air Base / Subic Bay Naval Base (Anchor 5)
-- [ ] 1941-12-08 — Pearl Harbor (待補 primary source)
-- [ ] 1945 — WWII 結束 / Japan occupation / Okinawa base network (Anchor 3, 6, 7)
-- [ ] 1951-09-08 — San Francisco Peace Treaty signed (Anchor 4, partial)
-- [ ] 1952-04-28 — SF Treaty effective + US-Japan Security Treaty (Anchor 4)
+| # | Anchor | Source alignment | Readiness | Visual material |
+|---|--------|------------------|-----------|-----------------|
+| 1 | 1898 — Spanish-American War / Philippines acquisition | ✅ GenEd 1017 v2 | **Ready** | Map pin (Luzon/Caribbean) + caption |
+| 2 | 1899-1902 — Philippine-American War 鎮壓 | ✅ GenEd 1017 v2 「1899-1902 鎮壓」 | **Ready** (Sunday 2026-07-12 fill proposal) | Map pin (Visayas/Luzon) + caption |
+| 3 | 1902 — PAW 結束 / Garrison institutionalization | ✅ GenEd 1017 v2 | **Ready** | Map pin (Manila) + caption |
+| 4 | 1903 — Clark Air Base (Anchor 5) | ✅ v2 「Key Bases」 row 1 | **Ready** (Sunday 2026-07-12 fill proposal) | Map pin (Luzon) + caption |
+| 5 | 1901 — Subic Bay Naval Base (Anchor 5) | ⚠️ Anchor 5 mention (1901 timing implied) | **Partial** (待 user verify exact year) | Map pin (Luzon) + caption |
+| 6 | 1945 — Japan occupation / Okinawa base network (Anchor 3, 6) | ✅ GenEd 1017 v2 | **Ready** | Map pin (Honshu + Okinawa) + caption |
+| 7 | 1951-1952 — SF Treaty + US-Japan Security Treaty (Anchor 4) | ✅ GenEd 1017 v2 「1945–1952」段 | **Ready** | Map pin (Tokyo) + caption |
+
+### Deliberately-blank anchor slots (Course 5 Cold War territory — 留 Phase 1 Week 5+)
+
+- [ ] 1950-06-25 — Korean War 開始 (Course 5 Hist 47)
+- [ ] 1960 — Anpo Treaty 修訂 (Course 5)
+- [ ] 1969-11-22 — Okinawa reversion agreement signed (Course 5)
+- [ ] 1972-05-15 — Okinawa reversion effective (Course 5)
+- [ ] 1941-12-08 — Pearl Harbor (⚠️ historical general knowledge, 待 primary source)
+- [ ] 1942-05 — Bataan/Corregidor 陷落 (⚠️ historical general knowledge, 待 primary source)
+
+(註：原本 "1941 Pearl Harbor" 同 "1942 Bataan/Corregidor" 喺 v0 spec 入面係 2 個 placeholder 候補，但 Sunday review 決定將呢 2 個降級做 blank-slot-to-verify — 因為 GenEd 1017 v2 完全冇 cover Pacific War 細節)
+
+### Anchor slot list (super-seeded by readiness table above)
+
+- [x] 1898 — Spanish-American War / Philippines acquisition (**Ready**)
+- [x] 1899-1902 — PAW 鎮壓 (**Ready** — Sunday fill)
+- [x] 1902 — PAW 結束 / garrison (**Ready**)
+- [x] 1903 — Clark Air Base / 1901 Subic Bay (Anchor 5) (**Ready / Partial**)
+- [x] 1945 — WWII 結束 / Japan occupation / Okinawa base network (Anchor 3, 6, 7) (**Ready**)
+- [x] 1951-09-08 — San Francisco Peace Treaty signed (Anchor 4) (**Ready**)
+- [x] 1952-04-28 — SF Treaty effective + US-Japan Security Treaty (Anchor 4) (**Ready**)
 
 ## Layer 2 — 1945–冷戰時期前進基地網絡嘅形成
 
