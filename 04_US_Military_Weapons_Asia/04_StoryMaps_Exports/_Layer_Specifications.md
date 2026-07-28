@@ -5,9 +5,11 @@ tags:
   - phase-1
   - sunday-深化日
   - us-military-weapons
-status: in-progress (v1 update — Week 4 reflexivity + cross-link + gap analysis added)
+status: in-progress (v1.1 update — Week 5 Layer 3 entry + GenEd 1068 scaffold cross-link added)
 date_created: 2026-07-05
-date_updated: 2026-07-19 (Week 4 Sunday 深化日)
+date_updated: 2026-07-26 (Week 5 Sunday 深化日)
+version_log: [v0 2026-07-05, v1 2026-07-19 Week4 Sun, v1.1 2026-07-26 Week5 Sun]
+sino_us_scaffold_added: "[[04_US_Military_Weapons_Asia/01_Timelines/Sino-US_Military_PREP_SCAFFOLD]]" (2026-07-26)
 source_course: "[[02_Harvard_Courses/101_Foundations/GenEd1017_Forced_to_Be_Free]]"
 deployment_source: "[[04_US_Military_Weapons_Asia/01_Timelines/1898-1945_Overseas_Colonial]]"
 hist1025_prep_scaffold: "[[04_US_Military_Weapons_Asia/01_Timelines/US_1607-2026_PREP_SCAFFOLD]]"
@@ -108,12 +110,73 @@ Per 專題說明，Phase 2 會加 2 個 layer：
 
 ---
 
+## Layer 3 (Phase 1 — HIST1025 Base Layer) — v1.1 新增 (Week 5 Sunday 深化日)
+
+> **Note**：呢個 Layer 3 唔同 Phase 2 嘅 Civilian Voice Layer 3。為咗避免 numbering conflict，呢個 Phase 1 Layer 3 命名為 **「HIST1025 Base Layer」**，Phase 2 嘅 Civilian Voice 將會 rename 做 **Layer 5**（per Sat 2026-07-25 brief 嘅 preview）。
+
+| Spec field | 內容 / Content |
+|------------|----------------|
+| **Layer name** | U.S. military footprint foundation (1607–1898) |
+| **Date range** | 1607-05-13 (Jamestown) → 1898-04-25 (Spanish-American War declaration) |
+| **Geographic scope** | Continental US (east coast → frontier → west coast) → Caribbean / Pacific（1898 最後 4 個月） |
+| **Anchor events** | 11 個 anchor slots per `[[04_US_Military_Weapons_Asia/01_Timelines/US_1607-2026_PREP_SCAFFOLD]]`；**全部 ⏸ placeholder 待 Sat grind fill** |
+| **Media type** | Map pins (continental US progression) + text caption per anchor |
+| **Color theme** | 17th–19th century earth tones (suggested) |
+| **Source attribution** | HIST1025 syllabus (待 Sat grind scrape) + Maier *Among Empires* (GenEd 1017 Path 2 borrow path) + Wood *Empire of Liberty* |
+| **Reflexivity note** | 11 個 anchor slots 預設會 silence Native American (1607 displacement), Mexican (1846-48 Treaty of Guadalupe Hidalgo), Filipino (1898 handover) 等 voices；每個 slot 有 reflexivity placeholder column (per scaffold) |
+
+### Layer 3 Anchor readiness (Week 5 Sunday 2026-07-26)
+
+| # | Anchor | Source alignment | Readiness |
+|---|--------|------------------|-----------|
+| 1 | 1607 — Jamestown colonial militia | ⏸ HIST1025 待 Sat scrape | **Placeholder** |
+| 2 | 1775-1783 — Continental Army → regular army | ⏸ HIST1025 待 Sat scrape | **Placeholder** |
+| 3 | 1803 — Louisiana Purchase (territorial expansion) | ⏸ HIST1025 待 Sat scrape | **Placeholder** |
+| 4 | 1812-1815 — War of 1812 | ⏸ HIST1025 待 Sat scrape | **Placeholder** |
+| 5 | 1846-1848 — Mexican-American War | ⏸ HIST1025 待 Sat scrape | **Placeholder** |
+| 6 | 1861-1865 — Civil War (industrial-scale warfare) | ⏸ HIST1025 待 Sat scrape | **Placeholder** |
+| 7 | 1898-04-25 — Spanish-American War declaration | ⏸ HIST1025 待 Sat scrape | **Placeholder** |
+| 8 | 1898-12-10 — Treaty of Paris (Philippines handover) | ⏸ HIST1025 待 Sat scrape | **Placeholder** |
+| 9 | 1903 — Clark Air Base / 1901 Subic Bay (GenEd 1017 接駁) | ✅ GenEd 1017 v2 Layer 1 Anchor 5 | **Ready** (handoff confirmed) |
+| 10 | 1941-12-08 — Pearl Harbor | ⏸ Course 5 Hist 47 待 Week 5+ scrape | **Blank-slot-to-verify** |
+| 11 | 1942-05 — Bataan/Corregidor | ⏸ Course 5 Hist 47 待 Week 5+ scrape | **Blank-slot-to-verify** |
+
+**Layer 3 note**：
+- Layer 3 純粹 structural scaffold；**0 fabricated content**
+- 11 個 anchor slots 入面，9 個 ⏸ placeholder 待 Sat grind fill，2 個 ⛔ blank-slot-to-verify (待 Course 5 Hist 47)
+- 1898 handoff anchor (Slot 7-8) 會 cross-link 到 Layer 1 Anchor 1 (Spanish-American War per GenEd 1017)
+- Sat 2026-07-25 grind **未 launch** (per Week 5 standup escalation pattern analysis) — Layer 3 readiness 維持 v1.1 placeholder state
+
+---
+
+## Layer 4 (Phase 1 — Sino-US Layer) — v1.1 cross-link stub (Week 5 Sunday 深化日)
+
+> **Note**：Layer 4 對應 GenEd 1068 嘅 Sino-US Military 1844-2026 timeline。**待 Sat grind** fill content。
+
+| Spec field | 內容 / Content (placeholder) |
+|------------|-------------------------------|
+| **Layer name** | Sino-US military interaction (1844–2026) |
+| **Date range** | 1844-07-03 (Treaty of Wanghia) → 2026 當下情景 (Taiwan scenario) |
+| **Geographic scope** | China (coastal → inland) → Taiwan Strait → South China Sea |
+| **Anchor events** | 9 個 anchor slots per `[[04_US_Military_Weapons_Asia/01_Timelines/Sino-US_Military_PREP_SCAFFOLD]]` (Week 5 Sunday 2026-07-26 created)；**全部 ⏸ placeholder 待 Sat grind fill** |
+| **Source attribution** | GenEd 1068 syllabus (待 Sat grind scrape) + Schell *The United States and China* + Schrecker (WWII Sino-US) + Halberstam *The Coldest Winter* (Korean War) |
+| **Reflexivity note** | 9 個 anchor slots 預設會 silence Qing 朝廷 / Chinese civilian / Taiwan / 改革開放 voice；per scaffold reflexivity placeholder column |
+
+**Layer 4 note**：
+- Layer 4 嘅 9 個 anchor slots 純粹 ⏸ placeholder scaffold；Sat grind 期間 fill
+- Sino-US timeline 同 HIST1025 timeline (Layer 3) + GenEd 1017 timeline (Layer 1) + Course 5 Hist 47 timeline (Layer 2) 嘅 cross-link anchor 包括：1898 (Boxer Rebellion), 1949 (PRC founding), 1950-53 (Korean War), 1972 (Nixon visit), 2026 (Taiwan scenario)
+- Avoid「文明衝突」framing (per Saturday brief Section 六 reflexivity trail 3)
+- Sino-US dual nature = cooperation + competition 而非 strategic interpretation
+
+---
+
 ## Reflexivity Trail (per DHG508)
 
 | Version | Date (UTC) | 改動 | Tone |
 |---------|-----------|------|------|
 | v0 (stub) | 2026-07-05 01:00 | 純 structural layer spec scaffold；對應 GenEd 1017 v2 嘅 Layer 1+2 框架；**冇** actual StoryMap output，亦**冇** new course content | Structural / stub |
 | **v1 (Week 4 Sunday 深化日 update)** | 2026-07-19 01:00 UTC | (1) Anchor readiness table 加 Week 4 reflexivity column；(2) 加 **Gap Analysis** subsection（Layer 1 仍然 ⛔ 嘅 5 個 Cold War anchors）；(3) 加 **Cross-link** section 顯示 GenEd 1017 → HIST1025 prep → GenEd 1068 → Hist 47 base network sequence；(4) 加 **Decision log** 記錄 Sunday push rule 嘅具體應用 | Structural / synthesis only |
+| **v1.1 (Week 5 Sunday 深化日 update)** | 2026-07-26 01:00 UTC | (1) 加 **Layer 3** entry：HIST1025 base layer (pre-GenEd1017 base network narrative)；(2) 加 **Sino-US scaffold cross-link** 至 Section 八；(3) Update Gap Analysis：HIST1025 ⛔ #6-7 (Pearl Harbor / Bataan) 仍然 pending Sat grind；(4) 加 **Week 5 decision log**：Saturday 2026-07-25 brief 嘅 non-launch status + Sunday escalation-flag | Structural / synthesis only |
 
 **Reflexivity note (v1 update)**：
 - v1 純粹由 v0 + Week 3 14-event fill proposal (`Week1_Canvas_14Event_FILL_PROPOSAL_2026-07-12.md`) + Saturday brief 嘅 HIST1025 chunk 3 structure 提煉，**冇** fabricate new course content
@@ -132,6 +195,17 @@ Per 專題說明，Phase 2 會加 2 個 layer：
 | Pearl Harbor + Bataan/Corregidor 降級做 blank-slot-to-verify | 因為 GenEd 1017 v2 完全冇 cover Pacific War 細節；Course 2 (HIST1025) syllabus read 之前唔可以預填 | per LLM-Loop pattern alert (2026-06-28 incident); 唔 fabricate course content |
 | Gap Analysis 獨立成 subsection | 將 Layer 1 ⛔ anchors 同 Layer 2 ⛔ anchors 嘅 dependency map 清楚列出 | DHG508 capstone §5 (civilian voice) 需要呢個 gap map 嚟 trace silenced voices |
 
+### v1.1 Decision log (Week 5 Sunday 深化日 — 2026-07-26)
+
+| Decision | Reframing | Why |
+|---------|-----------|-----|
+| Layer 3 命名為「HIST1025 Base Layer」而非 Phase 2 Civilian Voice | 避免 numbering conflict with Phase 2 Layer 3 (Civilian Voice); Phase 2 Layer 3 將會 rename 做 Layer 5 | structural clarity; per Sat 2026-07-25 brief preview |
+| Layer 4 新增 (Sino-US Layer) 對應 Course 3 (GenEd 1068) | 因為 Sat 2026-07-25 brief Block 4 規劃 GenEd 1068 recon + PREP scaffold; Sunday 將 scaffold 創建出嚟 (`Sino-US_Military_PREP_SCAFFOLD.md`) 並 cross-link 入 layer spec | structural consistency |
+| Sino-US scaffold creation Sunday OK | 雖然 cron rule 話「Sunday 唔開新 Phase 1 課」, 但 scaffold creation 屬 structural synthesis 而非 course grind; per Week 4 Sunday precedent (HIST1025 scaffold 2026-07-19 整) | Sunday = synthesis day; scaffold = structural synthesis, NOT user-side grind |
+| Sat 2026-07-25 grind ⏸ 0 launch — Layer 3 + Layer 4 readiness 維持 scaffold | 不可以 fabricate 任何 anchor content; Sat grind 必須由 user-side launch | per LLM-Loop pattern alert (2026-06-28 incident); 維持 0 fabricated content principle |
+| 2026 (Taiwan scenario) 作為 HIST1025 + GenEd 1068 嘅 cross-link | Sino-US Taiwan scenario 進入 active planning; Layer 3 Slot 11 + Layer 4 Slot 9 嘅 intersection 係 capstone §5 civilian voice 嘅 central anchor | structural alignment with capstone framework |
+| Sino-US scaffold 用 Schell borrow path (not GenEd 1017 Maier borrow) | 因為 GenEd 1068 primary text 唔同；borrow path per course-specific source | avoid cross-course borrow conflict |
+
 ---
 
 ## 八、Cross-link — Phase 1 Course Chain (Week 4 Sunday 新增)
@@ -145,10 +219,10 @@ Course 1 (GenEd 1017)         Course 2 (HIST1025)              Course 3 (GenEd 1
        │ 1898 ─交接點── 1898         │ 1898 ←──接駁── 1898              │ 1949 ←──接駁── 1949         │
        │ (Spanish-American War)      │ (US enters Asia)                │ (PRC founding)              │
        ▼                            ▼                                  ▼                            ▼
-[Layer 1: 1898-1945]         [待 Sat 2026-07-25 grind]         [待 Sat 2026-07-25 grind]   [待 Week 5+ grind]
-   5 anchors ✅                  11 anchors ⏸ placeholder          TBD                            TBD
-   1 anchor ⚠️ Partial                                                                          
-   6 anchors ⛔ (Course 5)                                                                      
+[Layer 1: 1898-1945]         [Layer 3: HIST1025 Base Layer]    [Layer 4: Sino-US Layer]      [Layer 2: 1945-1991]
+   5 anchors ✅                  11 anchors ⏸ placeholder          9 anchors ⏸ placeholder       ⏸ pending Course 5
+   1 anchor ⚠️ Partial             (Sat 2026-07-25 ⏸ 0 launch)      (Sat 2026-07-25 ⏸ 0 launch)
+   6 anchors ⛔ (Course 5)
 ```
 
 **接駁點** (Handoff points)：
@@ -156,11 +230,20 @@ Course 1 (GenEd 1017)         Course 2 (HIST1025)              Course 3 (GenEd 1
 - 1945 (WWII 結束): GenEd 1017 → Course 5 (Hist 47 Cold War) (1945-1952 屬 GenEd 1017 territory；1952+ 屬 Hist 47 territory)
 - 1949 (PRC founding): GenEd 1068 starts; HIST1025 + GenEd 1017 嘅 base network 由 cross-Strait dimension 加 Sino-US dimension
 - 1950-06-25 (Korean War): Course 5 takes over; 但 GenEd 1068 嘅 Sino-US dimension 同 Korean War entanglement 仍有 cross-link
+- 1972 (Nixon visit): Sino-US cooperation framework institutionalization; Sino-US base network narrative 嘅 cooperation + competition duality
+- 2026 (Taiwan scenario): HIST1025 Slot 11 + GenEd 1068 Slot 9 嘅 cross-Strait intersection
 
 **Reflexivity note (cross-link)**：
 - 呢個 sequence 純粹係 temporal chain，**唔係** strategic interpretation
 - 每個接駁點都有 1-2 個 anchor 喺前一門課 timeline 嘅尾 + 後一門課 timeline 嘅頭 overlap
 - Cross-link 嘅存在令 Phase 1 8 門課唔係孤立 8 份 notes，而係 1 個 continuous base network narrative
+
+### v1.1 cross-link additions (Week 5 Sunday 深化日)
+
+- **Layer 3 (HIST1025 Base Layer)** v1.1 新增對應 Course 2 timeline (1607-1898)；11 anchor slots 純粹 scaffold
+- **Layer 4 (Sino-US Layer)** v1.1 新增對應 Course 3 timeline (1844-2026)；9 anchor slots 純粹 scaffold
+- 4 個 timeline cross-link：GenEd 1017 (1898-1945) ↔ HIST1025 (1607-1898) 接駁 1898 Spanish-American War; HIST1025 (2001-2026) ↔ GenEd 1068 (2001-2026) 接駁 2026 Taiwan scenario; GenEd 1017 (1945-1991) ↔ Course 5 (1945-1991) 接駁 1945 WWII 結束; GenEd 1068 (1950-53) ↔ Course 5 (1950-53) 接駁 1950-06-25 Korean War
+- **v1.1 status note**：Sat 2026-07-25 grind ⏸ 0 launch — Layer 3 + Layer 4 readiness 維持 scaffold state
 
 ---
 
@@ -191,10 +274,12 @@ Layer 2 嘅 8 個 anchor slots 入面，5 個同 Layer 1 ⛔ #1-5 完全 overlap
 
 - `04_US_Military_Weapons_Asia/01_Timelines/1898-1945_Overseas_Colonial.md` — Layer 1 嘅 anchor data source (v2 deployed 2026-07-05)
 - `04_US_Military_Weapons_Asia/01_Timelines/US_1607-2026_PREP_SCAFFOLD.md` — HIST1025 prep scaffold (mirror template, ⏸ placeholder, Sunday 2026-07-19 created)
+- `04_US_Military_Weapons_Asia/01_Timelines/Sino-US_Military_PREP_SCAFFOLD.md` — GenEd 1068 prep scaffold (mirror template, ⏸ placeholder, **Sunday 2026-07-26 created** v1.1 cross-link)
 - `04_US_Military_Weapons_Asia/02_Bases_Networks/Week1_Canvas_GenEd1017_Linear.canvas` — 14-event Canvas scaffold (4/14 anchored + 10 placeholder)
 - `04_US_Military_Weapons_Asia/02_Bases_Networks/Week1_Canvas_14Event_FILL_PROPOSAL_2026-07-12.md` — 14-event fill proposal (7 proposed + 5 ⛔ + 1 ⚠️)
 - `02_Harvard_Courses/101_Foundations/GenEd1017_Forced_to_Be_Free.md` — v2 neutral source note
 - `00_大綱/Week_Standups/Week4_Standup_2026-07-19.md` — Week 4 standup (Sunday 2026-07-19 composed)
+- `00_大綱/Week_Standups/Week5_Standup_2026-07-26.md` — Week 5 standup (**Sunday 2026-07-26 composed** v1.1 add)
 
 ---
 
